@@ -1,0 +1,51 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.navbar-nav .nav-item {
+    margin-left: 15px;
+}
+
+
+.navbar-nav .nav-link {
+    padding: 12px 22px;      
+    min-width: 130px;       
+    text-align: center;
+    white-space: nowrap;     
+    font-size: 1.05rem;
+    font-weight: 500;
+}
+
+nav .container img{
+    max-width: 10%;
+    max-height: 10%;
+
+}
+
+.hero {
+    background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+                url('../assets/image/6613c83b-f208-46c7-92ac-38834b6d28c7.jpg') center/cover;
+    height: 80vh;
+    color: white;
+    display: flex;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+footer {
+    background: #111;
+    color: #ccc;
+}
